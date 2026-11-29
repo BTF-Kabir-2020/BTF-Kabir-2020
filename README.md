@@ -1,8 +1,8 @@
 ﻿# Pouya Ghourchiani
 
-**aka BTF Kabir · The Persian Rust Father 🦀** · Full-Stack & Infrastructure Engineer · TypeScript · Rust · NestJS · Next.js
+**Mohammad Pouya Ghourchiani** · aka BTF Kabir · The Persian Rust Father 🦀 · Full-Stack & Infrastructure Engineer · TypeScript · Rust · NestJS · Next.js
 
-CTO at [Amen Security](https://amensecurity.ca) · Site: [ghourchiani.ir](https://ghourchiani.ir)
+CTO at [Amen Security](https://amensecurity.ca) · Site: [ghourchiani.ir](https://ghourchiani.ir) · Surname page: [Ghourchiani](https://ghourchiani.ir/ghourchiani)
 
 I build production web platforms end-to-end — API, web, auth, deploy — and reach for Rust where it fits: control planes, CLIs, and developer tooling.
 
