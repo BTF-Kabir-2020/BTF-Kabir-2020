@@ -21,6 +21,7 @@ I build production web platforms end-to-end — API, web, auth, deploy — and r
 
 ## Now
 
+- **[Pomra](https://github.com/Ghourchiani/pomra)** — Local Evidence→Verdict CLI for payment webhooks (Go) — org project under [Ghourchiani](https://github.com/Ghourchiani). Docker: `ghcr.io/ghourchiani/pomra:0.1.0` · [releases](https://github.com/Ghourchiani/pomra/releases)
 - **[NebulaGrid](https://github.com/BTF-Kabir-2020/NebulaGrid)** — Open-source infrastructure control plane — Rust/Axum gateway with a React dashboard for servers, containers, VMs, Kubernetes, and storage. [wiki](https://github.com/BTF-Kabir-2020/NebulaGrid/wiki) · [status & roadmap](https://github.com/BTF-Kabir-2020/NebulaGrid#status)
 - **[aurum-rs](https://github.com/BTF-Kabir-2020/aurum-rs)** — Financial market intelligence engine in Rust — real XAU/USD data, transparent rule-based BUY/SELL/HOLD signals. CLI · REST API · TUI · SQLite. [v0.1.0 release](https://github.com/BTF-Kabir-2020/aurum-rs/releases) with cargo-dist installers
 - **[BidiMD](https://github.com/BTF-Kabir-2020/BidiMD)** — RTL-first Markdown preview for VS Code — built for Persian and Arabic developers who shouldn't have to fight the editor. [VS Marketplace](https://marketplace.visualstudio.com/items?itemName=BTF-Kabir.bidimd) · [Open VSX](https://open-vsx.org/extension/BTF-Kabir/bidimd)
