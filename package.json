@@ -1,0 +1,13 @@
+{
+  "name": "btf-kabir-2020-profile",
+  "private": true,
+  "type": "module",
+  "description": "GitHub profile README + self-hosted stat cards (no third-party card host)",
+  "scripts": {
+    "cards": "node scripts/build-cards.mjs",
+    "preview": "node -e \"console.log('open preview.html in a browser')\""
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
