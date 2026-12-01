@@ -51,33 +51,33 @@
     <rect x="22" y="122" width="37.4" height="3" rx="1.5" fill="#00ADD8" opacity=".85"/>
   </g>
   <g>
-    <circle cx="24.5" cy="134.5" r="2.5" fill="#89E051"/>
+    <circle cx="24.5" cy="134.5" r="2.5" fill="#F34B7D"/>
     <text x="34" y="138" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="11" font-weight="500"
-          fill="#C9D3DF">Shell</text>
+          fill="#C9D3DF">C++</text>
     <text x="402" y="138" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10"
-          fill="#8B98A9">4.8%</text>
+          fill="#8B98A9">2.3%</text>
     <rect x="22" y="142" width="380" height="3" rx="1.5" fill="#161D28"/>
-    <rect x="22" y="142" width="18.3" height="3" rx="1.5" fill="#89E051" opacity=".85"/>
+    <rect x="22" y="142" width="8.6" height="3" rx="1.5" fill="#F34B7D" opacity=".85"/>
   </g>
   <g>
-    <circle cx="24.5" cy="154.5" r="2.5" fill="#8B5CF6"/>
+    <circle cx="24.5" cy="154.5" r="2.5" fill="#89E051"/>
     <text x="34" y="158" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="11" font-weight="500"
-          fill="#C9D3DF">CSS</text>
+          fill="#C9D3DF">Shell</text>
     <text x="402" y="158" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10"
-          fill="#8B98A9">3.0%</text>
+          fill="#8B98A9">4.8%</text>
     <rect x="22" y="162" width="380" height="3" rx="1.5" fill="#161D28"/>
-    <rect x="22" y="162" width="11.4" height="3" rx="1.5" fill="#8B5CF6" opacity=".85"/>
+    <rect x="22" y="162" width="18.3" height="3" rx="1.5" fill="#89E051" opacity=".85"/>
   </g>
   <g>
-    <circle cx="24.5" cy="174.5" r="2.5" fill="#41B883"/>
+    <circle cx="24.5" cy="174.5" r="2.5" fill="#8B5CF6"/>
     <text x="34" y="178" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="11" font-weight="500"
-          fill="#C9D3DF">Vue</text>
+          fill="#C9D3DF">CSS</text>
     <text x="402" y="178" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,monospace" font-size="10"
           fill="#8B98A9">3.0%</text>
     <rect x="22" y="182" width="380" height="3" rx="1.5" fill="#161D28"/>
-    <rect x="22" y="182" width="11.3" height="3" rx="1.5" fill="#41B883" opacity=".85"/>
+    <rect x="22" y="182" width="11.4" height="3" rx="1.5" fill="#8B5CF6" opacity=".85"/>
   </g>
 
   <text x="22" y="200" font-family="-apple-system,BlinkMacSystemFont,'Segoe UI',Ubuntu,Helvetica,Arial,sans-serif" font-size="9" fill="#5D6B7C"
-        letter-spacing=".3">share by bytes · 12.6% across 13 other languages</text>
+        letter-spacing=".3">share by bytes · 13.3% across 13 other languages</text>
 </svg>

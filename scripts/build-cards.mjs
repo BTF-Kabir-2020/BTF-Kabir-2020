@@ -246,8 +246,18 @@ function langsCard({ langs, repoCount, bytes }) {
   const PAD = 22;
   const trackW = W - PAD * 2;
   const TOP = 6;
-  const shown = langs.slice(0, TOP);
-  const rest = 100 - shown.reduce((a, l) => a + l.pct, 0);
+
+  // Pinned: these four always hold a row, whatever the byte math says. The rest
+  // of the chart is filled by size. A pinned language with zero bytes is skipped
+  // rather than faked.
+  const PINNED = ["Rust", "TypeScript", "Go", "C++"];
+  const byName = new Map(langs.map((l) => [l.name, l]));
+  const pinned = PINNED.map((n) => byName.get(n))
+    .filter(Boolean)
+    .sort((a, b) => b.pct - a.pct);
+  const rest = langs.filter((l) => !PINNED.includes(l.name));
+  const shown = [...pinned, ...rest].slice(0, TOP);
+  const leftover = 100 - shown.reduce((a, l) => a + l.pct, 0);
 
   const rowH = 20;
   const y0 = 78;
@@ -297,7 +307,7 @@ function langsCard({ langs, repoCount, bytes }) {
   ${rows}
 
   <text x="${PAD}" y="${H - 12}" font-family="${T.font}" font-size="9" fill="${T.faint}"
-        letter-spacing=".3">share by bytes · ${rest.toFixed(1)}% across ${langs.length - shown.length} other languages</text>
+        letter-spacing=".3">share by bytes · ${leftover.toFixed(1)}% across ${langs.length - shown.length} other languages</text>
 </svg>
 `;
 }
