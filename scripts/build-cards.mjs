@@ -96,23 +96,42 @@ async function api(p) {
 async function collect() {
   const user = await api(`/users/${USER}`);
 
-  const repos = [];
+  // Owned repos + every org repo this account can see. Org repos matter: pomra
+  // lives under /Ghourchiani, so a user-only walk drops Go out of the chart
+  // entirely and the card quietly lies about the stack.
+  const targets = [];
+
+  const own = [];
   for (let page = 1; ; page++) {
     const batch = await api(`/users/${USER}/repos?per_page=100&type=owner&page=${page}`);
-    repos.push(...batch);
+    own.push(...batch);
     if (batch.length < 100) break;
   }
-  const owned = repos.filter((r) => !r.fork && !r.archived);
-  const stars = owned.reduce((a, r) => a + r.stargazers_count, 0);
+  for (const r of own.filter((r) => !r.fork && !r.archived)) {
+    targets.push({ owner: USER, name: r.name, stars: r.stargazers_count });
+  }
+
+  const orgs = await api(`/user/orgs`).catch(() => []);
+  for (const org of orgs) {
+    const batch = await api(`/orgs/${org.login}/repos?per_page=100&type=public`).catch(() => []);
+    for (const r of batch.filter((r) => !r.fork && !r.archived)) {
+      targets.push({ owner: org.login, name: r.name, stars: r.stargazers_count });
+    }
+  }
+
+  const stars = targets.reduce((a, r) => a + r.stars, 0);
 
   const totals = {};
+  let repoCount = 0;
   await Promise.all(
-    owned.map(async (r) => {
+    targets.map(async (r) => {
       try {
-        const langs = await api(`/repos/${USER}/${r.name}/languages`);
+        const langs = await api(`/repos/${r.owner}/${r.name}/languages`);
+        if (!Object.keys(langs).length) return; // empty repo — no code, not counted
+        repoCount++;
         for (const [k, v] of Object.entries(langs)) totals[k] = (totals[k] || 0) + v;
       } catch {
-        /* empty repo — no language breakdown, skip */
+        /* 404 / empty — skip */
       }
     }),
   );
@@ -141,13 +160,13 @@ async function collect() {
       prs: c.totalPullRequestContributions ?? 0,
       reviews: c.totalPullRequestReviewContributions ?? 0,
       issues: c.totalIssueContributions ?? 0,
-      repos: owned.length,
+      repos: repoCount,
       stars,
       followers: user.followers,
     },
     langs,
     bytes,
-    repoCount: owned.length,
+    repoCount,
   };
 }
 

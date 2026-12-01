@@ -55,7 +55,7 @@ Merged fixes and selected protocol reviews in upstream Rust and JS projects:
 
 ## Stack
 
-`TypeScript`  `React`  `Next.js`  `NestJS`  `Node.js`  `Rust`  `Axum`  `Docker`  `Postgres`  `Redis`  `nginx`
+`TypeScript`  `React`  `Next.js`  `NestJS`  `Node.js`  `Rust`  `Axum`  `Go`  `Docker`  `Postgres`  `Redis`  `nginx`
 
 ---
 
