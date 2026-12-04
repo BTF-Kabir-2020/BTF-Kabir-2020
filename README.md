@@ -37,6 +37,7 @@ I build production web platforms end-to-end — API, web, auth, deploy — and r
 Merged fixes and selected protocol reviews in upstream Rust and JS projects:
 
 - [BurntSushi/ripgrep #3491](https://github.com/BurntSushi/ripgrep/pull/3491) — docs(faq): document Windows path separators and UTF-8 locale
+- - [containers/aardvark-dns #729](https://github.com/containers/aardvark-dns/pull/729) — contributed a regression test for NODATA behavior on known IPv4-only container names; merged upstream with maintainer follow-up for MX handling.
 - nitrojs/nitro [#4442](https://github.com/nitrojs/nitro/pull/4442) · [#4445](https://github.com/nitrojs/nitro/pull/4445) · [#4452](https://github.com/nitrojs/nitro/pull/4452) — docs fixes: `event.url.pathname` in hooks, route-scoped middleware path, `minify: false` for debugging workers
 - [biomejs/biome #11007](https://github.com/biomejs/biome/pull/11007) — fix: recognize `forwardRef` named components with ref params
 - [watchexec/watchexec #1059](https://github.com/watchexec/watchexec/pull/1059) — docs: quit on `Signal::Terminate`
