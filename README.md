@@ -29,6 +29,8 @@ I build production web platforms end-to-end — API, web, auth, deploy — and r
 - **[apt-mirror-pro](https://github.com/BTF-Kabir-2020/apt-mirror-pro)** — Ubuntu/Debian APT mirror switcher — speed tests, regional mirrors, DNS helpers, and mirror selection for restricted networks and unreliable egress
 - **[wireglass](https://github.com/BTF-Kabir-2020/wireglass)** — Local-only Rust CLI that walks DNS → TCP → TLS (ALPN) → HTTP/2 → HTTP/3 and reports each step as a real, reproducible measurement.
 - **[opencode-browser-agent](https://github.com/BTF-Kabir-2020/opencode-browser-agent)** — OpenCode plugin for agent-browser: policy-first browser automation for AI agents (persistent sessions, dev tools, auto-connect). TypeScript.
+- **[backend-framework-benchmarks](https://github.com/BTF-Kabir-2020/backend-framework-benchmarks)** — Reproducible local benchmarks of 21 backend frameworks, with raw runs, contract checks, and per-service configurations committed alongside the results.
+- **[cargo-rust-network-ir](https://github.com/BTF-Kabir-2020/cargo-rust-network-ir)** — Technical notes and experiments on Cargo & Rust network accessibility under restricted and local network conditions (fa/en).
 
 ---
 
@@ -37,7 +39,7 @@ I build production web platforms end-to-end — API, web, auth, deploy — and r
 Merged fixes and selected protocol reviews in upstream Rust and JS projects:
 
 - [BurntSushi/ripgrep #3491](https://github.com/BurntSushi/ripgrep/pull/3491) — docs(faq): document Windows path separators and UTF-8 locale
-- - [containers/aardvark-dns #729](https://github.com/containers/aardvark-dns/pull/729) — contributed a regression test for NODATA behavior on known IPv4-only container names; merged upstream with maintainer follow-up for MX handling.
+- [containers/aardvark-dns #729](https://github.com/containers/aardvark-dns/pull/729) — contributed a regression test for NODATA behavior on known IPv4-only container names; merged upstream with maintainer follow-up for MX handling.
 - nitrojs/nitro [#4442](https://github.com/nitrojs/nitro/pull/4442) · [#4445](https://github.com/nitrojs/nitro/pull/4445) · [#4452](https://github.com/nitrojs/nitro/pull/4452) — docs fixes: `event.url.pathname` in hooks, route-scoped middleware path, `minify: false` for debugging workers
 - [biomejs/biome #11007](https://github.com/biomejs/biome/pull/11007) — fix: recognize `forwardRef` named components with ref params
 - [watchexec/watchexec #1059](https://github.com/watchexec/watchexec/pull/1059) — docs: quit on `Signal::Terminate`
@@ -50,7 +52,7 @@ Merged fixes and selected protocol reviews in upstream Rust and JS projects:
 
 ### Open
 
-- [rust-lang/rust-clippy #17916](https://github.com/rust-lang/rust-clippy/pull/17916) — fix: `single_component_path_imports` FP when used via `crate::` / `super::` — 2 approvals, `S-waiting-on-review`.
+- [rust-lang/rust-clippy #17916](https://github.com/rust-lang/rust-clippy/pull/17916) — fix: `single_component_path_imports` FP when used via `crate::` / `super::` — open, awaiting review.
 
 ---
 
